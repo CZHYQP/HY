@@ -177,6 +177,10 @@ html[lang="en"] .hero h1{font-size:30px;letter-spacing:3px}
 .contact-info li{list-style:none;margin-bottom:18px;color:var(--sub);font-size:15px}
 .contact-info strong{color:var(--text)}
 .form-msg{margin-top:16px;color:var(--gold-hi);font-size:14px;min-height:20px}
+.qr-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.qr-card{background:var(--bg2);border:1px solid var(--line);padding:14px;text-align:center}
+.qr-card img{width:100%;height:auto;display:block}
+.qr-card figcaption{margin-top:10px;color:var(--gold-hi);font-size:13px;letter-spacing:1px}
 
 /* ---------- 页脚 ---------- */
 footer{border-top:1px solid var(--line);background:#0A0A0C;padding:40px 0 28px;margin-top:60px}
@@ -215,6 +219,7 @@ footer{border-top:1px solid var(--line);background:#0A0A0C;padding:40px 0 28px;m
 }
 @media(max-width:560px){
   .prod-grid,.proc-grid,.case-grid,.entry-strip,.adv-grid,.cert-grid{grid-template-columns:1fr}
+  .qr-grid{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
   h2.sec-title{font-size:26px}
   .slogan{font-size:28px;letter-spacing:1px}
@@ -404,10 +409,21 @@ footer{border-top:1px solid var(--line);background:#0A0A0C;padding:40px 0 28px;m
           <li><strong data-i18n="contact.c1">公司：</strong><span data-i18n="contact.c1val">常州昊源汽车配件有限公司</span></li>
           <li><strong data-i18n="contact.c2">业务：</strong><span data-i18n="contact.c2val">高端MPV座椅电动化定制 · 改装配件配套</span></li>
           <li><strong data-i18n="contact.c3">渠道合作：</strong><span data-i18n="contact.c3val">欢迎商务车改装门店与渠道洽谈合作</span></li>
-          <li><strong data-i18n="contact.c4">电话：</strong>18994779997 / 18052702728</li>
+          <li><strong data-i18n="contact.c4sale">咨询：</strong>18994779997 / 18052702728</li>
+          <li><strong data-i18n="contact.c4tech">技术：</strong>13401688870 / 15961254483</li>
           <li><strong data-i18n="contact.c5">地址：</strong>江苏常州武进礼嘉王言桥170号</li>
           <li><strong data-i18n="contact.c6">邮箱：</strong>w00baobao@163.com</li>
         </ul>
+        <div class="qr-grid">
+          <figure class="qr-card">
+            <img src="assets/qr-1688.jpg" alt="源头工厂供应链二维码">
+            <figcaption data-i18n="contact.qr1">1688 店铺</figcaption>
+          </figure>
+          <figure class="qr-card">
+            <img src="assets/qr-tech.jpg" alt="微信扫一扫二维码">
+            <figcaption data-i18n="contact.qr2">技术指导</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </div>
@@ -488,7 +504,7 @@ zh:{
    tl3:{yr:'零重力专利',txt:'拓展零重力与中排无轨方案，取得零重力专利。'},
    tl4:{yr:'多车型适配',txt:'覆盖别克 GL8、丰田赛那、腾势 D9、岚图梦想家、问界 M9、理想、魏牌高山、传祺、比亚迪夏、奔驰 V 级等主流高端 MPV，配套前排电动化、中排无轨、旋转、零重力与三排座椅躺平等方案。'}},
  case:{title:'案例展示',sub:'分车型、分系列的装车实拍与改装前后对比，图片统一光影与色调。'},
- contact:{title:'联系我们',l1:'姓名',ph1:'您的称呼',l2:'联系方式',ph2:'电话或微信',l3:'车型 / 年款',ph3:'如：腾势D9 2024款',l4:'改装需求',ph4:'如需电动前后、无轨、旋转、零重力、功能件等',submit:'提交咨询',c1:'公司：',c1val:'常州昊源汽车配件有限公司',c2:'业务：',c2val:'高端MPV座椅电动化定制 · 改装配件配套',c3:'渠道合作：',c3val:'欢迎商务车改装门店与渠道洽谈合作',c4:'电话：',c5:'地址：',c6:'邮箱：'},
+ contact:{title:'联系我们',l1:'姓名',ph1:'您的称呼',l2:'联系方式',ph2:'电话或微信',l3:'车型 / 年款',ph3:'如：腾势D9 2024款',l4:'改装需求',ph4:'如需电动前后、无轨、旋转、零重力、功能件等',submit:'提交咨询',c1:'公司：',c1val:'常州昊源汽车配件有限公司',c2:'业务：',c2val:'高端MPV座椅电动化定制 · 改装配件配套',c3:'渠道合作：',c3val:'欢迎商务车改装门店与渠道洽谈合作',c4sale:'咨询：',c4tech:'技术：',c5:'地址：',c6:'邮箱：',qr1:'源头工厂供应链',qr2:'微信扫一扫'},
  foot:{about:'高端MPV座椅电动化定制，滑轨与零重力专利，专车专用开模，无损改装。',prod:'产品系列',nav:'导航',cr1:'© 2026 常州昊源汽车配件有限公司 · 昊源，代表一种专业！',cr2:'信息以实际经营为准'},
  fp:{p1:'前排手改电套件',p2:'中排无轨改装套件',p3:'三排座椅躺平套件',p4:'座椅功能件',p5:'CMC-II 阻尼杆'},
  linkMore:'查看详情',modalSell:'核心卖点',modalFit:'适配方向',modalInstall:'安装说明',modalFaq:'常见问题',
@@ -521,7 +537,7 @@ en:{
    tl3:{yr:'Zero-Gravity Patent',txt:'Zero-gravity and rail-free second-row solutions expanded; zero-gravity patent obtained.'},
    tl4:{yr:'Multi-Model Fit',txt:'Covers premium MPVs such as Buick GL8, Toyota Sienna, Denza D9, VOYAH Dreamer, AITO M9, Li Auto, WEY Gaoshan, Trumpchi, BYD Xia and Mercedes-Benz V-Class, with front electrification, rail-free, rotation, zero-gravity and third-row recline solutions.'}},
  case:{title:'Cases',sub:'Real installation photos and before/after comparisons by model and series, with consistent lighting and tone.'},
- contact:{title:'Contact Us',l1:'Name',ph1:'Your name',l2:'Contact',ph2:'Phone or WeChat',l3:'Model / Year',ph3:'e.g. Denza D9 2024',l4:'Requirements',ph4:'e.g. electric fore-aft, rail-free, rotation, zero-gravity, comfort parts',submit:'Submit Inquiry',c1:'Company: ',c1val:'Changzhou Haoyuan Auto Parts Co., Ltd.',c2:'Business: ',c2val:'Premium MPV seat electrification · modification accessories',c3:'Partnership: ',c3val:'Business-vehicle modification shops and channels are welcome to partner.',c4:'Phone: ',c5:'Address: ',c6:'Email: '},
+ contact:{title:'Contact Us',l1:'Name',ph1:'Your name',l2:'Contact',ph2:'Phone or WeChat',l3:'Model / Year',ph3:'e.g. Denza D9 2024',l4:'Requirements',ph4:'e.g. electric fore-aft, rail-free, rotation, zero-gravity, comfort parts',submit:'Submit Inquiry',c1:'Company: ',c1val:'Changzhou Haoyuan Auto Parts Co., Ltd.',c2:'Business: ',c2val:'Premium MPV seat electrification · modification accessories',c3:'Partnership: ',c3val:'Business-vehicle modification shops and channels are welcome to partner.',c4sale:'Sales: ',c4tech:'Technical: ',c5:'Address: ',c6:'Email: ',qr1:'Source Factory Supply',qr2:'Scan with WeChat'},
  foot:{about:'Premium MPV seat electrification, slide-rail and zero-gravity patents, vehicle-specific tooling, non-destructive modification.',prod:'Products',nav:'Navigation',cr1:'© 2026 Changzhou Haoyuan Auto Parts Co., Ltd. · HAOYUAN: Professionalism, Redefined!',cr2:'Details subject to actual operation'},
  fp:{p1:'Front Manual-to-Electric Kit',p2:'Rail-Free Second-Row Kit',p3:'Third-Row Recline Kit',p4:'Seat Accessories',p5:'CMC-II Damping Rod'},
  linkMore:'Details',modalSell:'Key Features',modalFit:'Compatibility',modalInstall:'Installation',modalFaq:'FAQ',
