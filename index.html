@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>昊源汽配 HAOYUAN｜高端MPV座椅电动化定制 · 黑金殿堂</title>
+<meta name="description" id="metaDesc" content="常州昊源汽车配件有限公司，2011年成立，滑轨与零重力专利，专车专用开模，无损改装，高端MPV座椅电动化、中排无轨、零重力座椅、CMC-II阻尼杆。">
+<style>
+@font-face{
+  font-family:"Source Han Serif CN";
+  src:url("https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/infinite-canvas/fonts/v1/source-han-serif-cn/source-han-serif-cn-semi-bold.otf") format("opentype");
+  font-weight:600;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"Source Han Sans SC VF";
+  src:url("https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/infinite-canvas/fonts/v1/source-han-sans-sc-vf/source-han-sans-sc-vf.otf") format("opentype");
+  font-weight:250 900;font-style:normal;font-display:swap;
+}
+:root{
+  --bg:#0D0D0F; --bg2:#16161A; --card:#16161A; --gold:#C9A24B; --gold-hi:#E8C87A;
+  --text:#EDE3C8; --sub:#93855F; --line:#3A3428;
+  --gilt-grad:linear-gradient(180deg,#F6E7B8 0%,#D9B45F 45%,#A9823A 80%,#8F6E2E 100%);
+  --serif:"Source Han Serif CN",Georgia,'Times New Roman','Songti SC','STSong','SimSun',serif;
+  --heavy:"Source Han Sans SC VF",'Microsoft YaHei','PingFang SC',sans-serif;
+  --sans:'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif;
+  --maxw:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.hidden{display:none !important}
+
+/* ---------- 顶部导航 ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(13,13,15,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:20px;letter-spacing:2px;color:var(--gold-hi)}
+.logo-mark{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.logo-text{display:flex;flex-direction:column;line-height:1.2}
+.logo small{font-size:12px;letter-spacing:3px;color:var(--gold)}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center}
+.nav-links a{font-size:14px;color:var(--sub);letter-spacing:1px;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold-hi)}
+.nav-links .sep{color:var(--line)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{display:block;width:18px;height:1.5px;background:var(--gold-hi)}
+.mobile-menu{display:none;flex-direction:column;background:var(--bg2);border-bottom:1px solid var(--line)}
+.mobile-menu a{padding:16px 24px;border-top:1px solid var(--line);color:var(--sub);font-size:15px}
+.mobile-menu a.active{color:var(--gold-hi)}
+.mobile-menu.open{display:flex}
+.lang-switch{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--sub);cursor:pointer;background:none;border:1px solid var(--line);border-radius:2px;padding:7px 11px;letter-spacing:1px}
+.lang-switch .on{color:var(--gold-hi)}
+.lang-switch:hover{border-color:var(--gold)}
+
+/* ---------- 视图通用 ---------- */
+.view{padding-top:72px;min-height:100vh}
+.section{padding:72px 0}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-bottom:16px}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--gold)}
+h2.sec-title{font-family:var(--heavy);font-size:34px;font-weight:700;margin-bottom:14px;background:var(--gilt-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-sub{color:var(--sub);max-width:640px;font-size:15px}
+
+/* ---------- 首页 Hero（对齐概念图） ---------- */
+.hero{position:relative;min-height:calc(100vh - 72px);display:flex;align-items:center;overflow:hidden;text-align:left}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(circle at 70% 35%,rgba(201,162,75,.16),transparent 55%),linear-gradient(100deg,#0D0D0F 30%,#161310 100%)}
+.hero-photo{position:absolute;top:0;right:0;bottom:0;width:62%;background-size:cover;background-position:center left;opacity:.9}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(13,13,15,.5) 30%,transparent 60%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;width:100%}
+.hero-left{max-width:720px}
+.slogan-wrap{display:inline-block;max-width:100%;width:max-content;position:relative;top:-56px}
+.slogan-line{width:100%;height:2px;background:var(--gold);margin:14px 0 0}
+.slogan{display:block;width:max-content;max-width:100%;font-size:64px;letter-spacing:2px;white-space:nowrap;margin-bottom:0;font-family:var(--heavy);font-weight:900;background:linear-gradient(180deg,#FFFDF5 0%,#FCF0C4 35%,#F9E19E 60%,#F2D184 80%,#FBECB6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0.4px rgba(210,175,95,.25);text-shadow:0 1px 1px rgba(0,0,0,.15)}
+html[lang="en"] .slogan{font-size:34px;letter-spacing:1px}
+html[lang="en"] .hero h1{font-size:30px;letter-spacing:3px}
+.hero h1{font-family:var(--heavy);font-size:44px;line-height:1.2;letter-spacing:8px;font-weight:900;margin-bottom:24px;background:var(--gilt-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .metal{background:var(--gilt-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-family:var(--sans);font-weight:400;color:var(--text);opacity:.85;font-size:17px;max-width:520px;margin:0 0 36px;letter-spacing:1px}
+.btn-row{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-start}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;font-size:15px;letter-spacing:1px;cursor:pointer;border-radius:2px;transition:all .2s;border:1px solid transparent}
+.btn-gold{background:var(--gold);color:#16161A;font-weight:600}
+.btn-gold:hover{background:var(--gold-hi)}
+.btn-line{border-color:var(--gold);color:var(--gold-hi);background:transparent}
+.btn-line:hover{background:rgba(201,162,75,.1)}
+.btn .arrow{font-size:14px}
+
+/* 首页产品条（对齐概念图五卡片） */
+.entry-strip{position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin:0 auto;padding:0 24px;max-width:var(--maxw);padding-bottom:64px}
+.entry{background:var(--card);border:1px solid var(--line);overflow:hidden;transition:border-color .2s;cursor:pointer}
+.entry:hover{border-color:var(--gold)}
+.entry .pic{height:170px;overflow:hidden;background:#101013;background-size:cover;background-position:center;position:relative}
+.entry .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,16,19,.1),rgba(16,16,19,.5))}
+.entry .p1{background-image:url('assets/prod1.jpg')}
+.entry .p2{background-image:url('assets/prod2.jpg')}
+.entry .p3{background-image:url('assets/prod3.jpg')}
+.entry .p4{background-image:url('assets/prod4.jpg')}
+.entry .p5{background-image:url('assets/prod5.jpg')}
+.entry .body{padding:18px 18px 22px;text-align:center}
+.entry h3{font-family:var(--heavy);font-size:17px;font-weight:700;margin-bottom:8px;background:var(--gilt-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.entry p{color:var(--sub);font-size:12.5px;line-height:1.5}
+
+/* 优势 */
+.adv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+.adv{text-align:center;padding:30px 18px;background:var(--bg2);border:1px solid var(--line)}
+.adv .num{font-family:var(--heavy);font-weight:700;font-size:30px;background:var(--gilt-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.adv h4{margin:10px 0 6px;font-size:15px;color:var(--text)}
+.adv p{color:var(--sub);font-size:13px}
+
+/* ---------- 产品卡片（内页） ---------- */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.prod-card{background:var(--card);border:1px solid var(--line);padding:30px;transition:transform .2s,border-color .2s;cursor:pointer}
+.prod-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.prod-card .ic{width:46px;height:46px;color:var(--gold);margin-bottom:18px}
+.prod-card h3{font-family:var(--heavy);font-weight:700;font-size:20px;margin-bottom:10px;background:var(--gilt-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.prod-card p{color:var(--sub);font-size:14px;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12px;color:var(--gold-hi);border:1px solid var(--line);padding:4px 10px;border-radius:2px}
+.link-more{display:inline-flex;align-items:center;gap:6px;color:var(--gold);font-size:13px;margin-top:16px;letter-spacing:1px}
+
+/* ---------- 车型适配 ---------- */
+.model-table{width:100%;border-collapse:collapse;margin-top:36px}
+.model-table th,.model-table td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+.model-table th{color:var(--gold);font-weight:600;letter-spacing:1px;font-size:13px}
+.model-table td{color:var(--text)}
+.status{color:var(--gold-hi);font-size:13px}
+.note{margin-top:18px;color:var(--sub);font-size:17px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--gold)}
+
+/* ---------- 专利工艺 ---------- */
+.proc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.proc{background:var(--bg2);border:1px solid var(--line);padding:28px}
+.proc .ic{width:40px;height:40px;color:var(--gold);margin-bottom:16px}
+.proc h3{font-size:17px;margin-bottom:10px;color:var(--gold-hi)}
+.proc p{color:var(--sub);font-size:14px}
+
+/* 资质荣誉 */
+.cert-title{margin-top:56px}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
+.cert{background:var(--bg2);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:14px}
+.cert .pic{background:#F5F1EA;padding:12px;display:flex;align-items:center;justify-content:center;min-height:180px}
+.cert .pic img{width:100%;height:auto;max-height:200px;object-fit:contain}
+.cert h3{font-family:var(--heavy);font-weight:700;font-size:16px;color:var(--gold-hi)}
+.cert p{color:var(--sub);font-size:13px;line-height:1.5}
+
+/* ---------- 关于 ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:36px}
+.about-grid p{color:var(--sub);margin-bottom:16px;font-size:15px}
+.about-grid p strong{color:var(--text)}
+.about-list{margin:0 0 16px 0;padding-left:20px}
+.about-list li{color:var(--sub);font-size:15px;line-height:1.7;margin-bottom:10px;list-style:disc}
+.timeline{border-left:1px solid var(--line);padding-left:24px}
+.timeline li{list-style:none;margin-bottom:22px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.timeline .yr{font-family:var(--serif);color:var(--gold-hi);font-size:16px}
+.timeline .txt{color:var(--sub);font-size:14px}
+
+/* ---------- 案例 ---------- */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.case{background:var(--card);border:1px solid var(--line);overflow:hidden}
+.case .ph{height:180px;background:linear-gradient(135deg,#1c1c21,#101013);background-size:cover;background-position:center;background-repeat:no-repeat;display:flex;align-items:center;justify-content:center;color:var(--line)}
+.case .c1{background-image:url('assets/case1.jpg')}
+.case .c2{background-image:url('assets/case2.jpg')}
+.case .c3{background-image:url('assets/case3.jpg')}
+.case .c4{background-image:url('assets/case4.jpg')}
+.case .c5{background-image:url('assets/case5.jpg')}
+.case .c6{background-image:url('assets/case6.jpg')}
+.case .body{padding:22px}
+.case h3{font-size:16px;margin-bottom:8px;color:var(--gold-hi)}
+.case p{color:var(--sub);font-size:13px}
+
+/* ---------- 联系 ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px}
+.form label{display:block;font-size:13px;color:var(--sub);margin:14px 0 6px;letter-spacing:1px}
+.form input,.form select,.form textarea{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--text);padding:12px 14px;font-size:14px;font-family:var(--sans);border-radius:2px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
+.form textarea{min-height:96px;resize:vertical}
+.contact-info li{list-style:none;margin-bottom:18px;color:var(--sub);font-size:15px}
+.contact-info strong{color:var(--text)}
+.form-msg{margin-top:16px;color:var(--gold-hi);font-size:14px;min-height:20px}
+
+/* ---------- 页脚 ---------- */
+footer{border-top:1px solid var(--line);background:#0A0A0C;padding:40px 0 28px;margin-top:60px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;margin-bottom:28px}
+.foot-grid h4{display:flex;align-items:center;gap:10px;color:var(--gold-hi);font-size:14px;margin-bottom:14px;letter-spacing:1px}
+.foot-mark{width:30px;height:30px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.foot-grid li{list-style:none;margin-bottom:10px}
+.foot-grid a,.foot-grid li{color:var(--sub);font-size:13px}
+.copyright{border-top:1px solid var(--line);padding-top:22px;color:var(--sub);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* ---------- 弹窗 ---------- */
+.modal-mask{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:200;display:none;align-items:center;justify-content:center;padding:24px}
+.modal-mask.open{display:flex}
+.modal{background:var(--bg2);border:1px solid var(--gold);max-width:680px;width:100%;max-height:82vh;overflow-y:auto;padding:36px}
+.modal h3{font-family:var(--heavy);font-weight:700;font-size:26px;color:var(--gold-hi);margin-bottom:14px}
+.modal h4{font-size:15px;color:var(--gold);margin:20px 0 10px;letter-spacing:1px}
+.modal p,.modal li{color:var(--sub);font-size:14px}
+.modal ul{padding-left:18px}
+.modal li{margin-bottom:8px}
+.modal-close{float:right;background:none;border:1px solid var(--line);color:var(--sub);width:34px;height:34px;cursor:pointer;border-radius:2px;font-size:16px}
+.modal-close:hover{border-color:var(--gold);color:var(--gold-hi)}
+
+.to-top{position:fixed;right:28px;bottom:28px;width:44px;height:44px;border:1px solid var(--gold);background:var(--bg2);color:var(--gold-hi);cursor:pointer;border-radius:2px;display:none;z-index:90}
+.to-top.show{display:block}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:960px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .prod-grid,.proc-grid,.case-grid,.cert-grid{grid-template-columns:repeat(2,1fr)}
+  .entry-strip,.adv-grid{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:30px;letter-spacing:4px}
+  .slogan{font-size:34px;letter-spacing:2px}
+  .hero-photo{width:100%;opacity:.4}
+  .nav-links{display:none}
+  .burger{display:flex}
+}
+@media(max-width:560px){
+  .prod-grid,.proc-grid,.case-grid,.entry-strip,.adv-grid,.cert-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  h2.sec-title{font-size:26px}
+  .slogan{font-size:28px;letter-spacing:1px}
+  .hero h1{font-size:26px;letter-spacing:2px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header>
+  <nav class="nav">
+    <a href="#home" class="logo"><img class="logo-mark" src="assets/logo.png" alt="昊源汽配 LOGO"><span class="logo-text">昊源汽配<small>HAOYUAN</small></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-view="home" data-i18n="nav.home" class="active">首页</a></li>
+      <li><span class="sep">|</span></li>
+      <li><a href="#products" data-view="products" data-i18n="nav.products">产品系列</a></li>
+      <li><span class="sep">|</span></li>
+      <li><a href="#models" data-view="models" data-i18n="nav.models">车型适配</a></li>
+      <li><span class="sep">|</span></li>
+      <li><a href="#cases" data-view="cases" data-i18n="nav.cases">案例展示</a></li>
+      <li><span class="sep">|</span></li>
+      <li><a href="#patents" data-view="patents" data-i18n="nav.patents">专利工艺</a></li>
+      <li><span class="sep">|</span></li>
+      <li><a href="#about" data-view="about" data-i18n="nav.about">关于昊源</a></li>
+      <li><span class="sep">|</span></li>
+      <li><a href="#contact" data-view="contact" data-i18n="nav.contact">联系我们</a></li>
+    </ul>
+    <button class="lang-switch" id="langSwitch" aria-label="语言切换"><span data-lang="zh" class="on">中文</span><span>/</span><span data-lang="en">EN</span></button>
+    <button class="burger" id="burger" aria-label="菜单"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" data-view="home" data-i18n="nav.home">首页</a>
+    <a href="#products" data-view="products" data-i18n="nav.products">产品系列</a>
+    <a href="#models" data-view="models" data-i18n="nav.models">车型适配</a>
+    <a href="#patents" data-view="patents" data-i18n="nav.patents">专利工艺</a>
+    <a href="#about" data-view="about" data-i18n="nav.about">关于昊源</a>
+    <a href="#cases" data-view="cases" data-i18n="nav.cases">案例展示</a>
+    <a href="#contact" data-view="contact" data-i18n="nav.contact">联系我们</a>
+    <button class="lang-switch" id="langSwitchM" style="margin:14px 24px"><span data-lang="zh" class="on">中文</span><span>/</span><span data-lang="en">EN</span></button>
+  </div>
+</header>
+
+<main>
+<!-- ===== 视图：首页 ===== -->
+<section class="view" id="view-home">
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-photo" style="background-image:url('assets/hero.jpg')"></div>
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="slogan-wrap">
+          <span class="slogan" data-i18n="hero.slogan">昊源，代表一种专业！</span>
+          <div class="slogan-line"></div>
+        </div>
+        <h1><span data-i18n="hero.h1a">以工艺</span><br><span class="metal" data-i18n="hero.h1b">重塑商务座舱</span></h1>
+        <p class="lead" data-i18n="hero.lead">高端MPV座椅电动化定制 · 滑轨与零重力专利技术</p>
+        <div class="btn-row">
+          <a href="#products" class="btn btn-gold" data-view="products" data-i18n="hero.btn1">了解产品 <span class="arrow">›</span></a>
+          <a href="#about" class="btn btn-line" data-view="about" data-i18n="hero.btn2">品牌故事 <span class="arrow">›</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="entry-strip" id="homeEntries"></div>
+  <div class="section container">
+    <div class="eyebrow">Why HAOYUAN</div>
+    <h2 class="sec-title" data-i18n="adv.title">专业，体现在每一处机构</h2>
+    <p class="sec-sub" data-i18n="adv.sub">从测量、开模到装配与出厂检验，以专利与工艺支撑高端商务座舱升级。</p>
+    <div class="adv-grid" id="homeAdv"></div>
+  </div>
+</section>
+
+<!-- ===== 视图：产品系列 ===== -->
+<section class="view hidden" id="view-products">
+  <div class="section container">
+    <div class="eyebrow">Product Series</div>
+    <h2 class="sec-title" data-i18n="prod.title">五大产品系列</h2>
+    <p class="sec-sub" data-i18n="prod.sub">从前排电动化到三排座椅躺平与阻尼杆，专车专用，按需叠加功能件。点击卡片查看详情。</p>
+    <div class="prod-grid" id="prodGrid"></div>
+  </div>
+</section>
+
+<!-- ===== 视图：车型适配 ===== -->
+<section class="view hidden" id="view-models">
+  <div class="section container">
+    <div class="eyebrow">Compatibility</div>
+    <h2 class="sec-title" data-i18n="model.title">车型适配查询</h2>
+    <p class="sec-sub" data-i18n="model.sub">下列为当前主要覆盖方向，具体年款、版本与动力形式以实车核对为准。</p>
+    <table class="model-table">
+      <thead><tr><th data-i18n="model.th1">品牌方向</th><th data-i18n="model.th2">代表车型</th><th data-i18n="model.th3">可适配套件方向</th><th data-i18n="model.th4">适配状态</th></tr></thead>
+      <tbody id="modelBody"></tbody>
+    </table>
+    <p class="note" data-i18n="model.note">说明：以上只展示了部分适配车型，下单前可通过邮箱等联系方式提供全部适配车型与年款，确认对应套件与功能件；不同配置（高配/低配、座椅布局）适配存在差异。</p>
+  </div>
+</section>
+
+<!-- ===== 视图：专利与工艺 ===== -->
+<section class="view hidden" id="view-patents">
+  <div class="section container">
+    <div class="eyebrow">Patent & Craft</div>
+    <h2 class="sec-title" data-i18n="pat.title">专利与工艺</h2>
+    <p class="sec-sub" data-i18n="pat.sub">拥有滑轨专利与零重力专利，从研发试制到出厂检验形成完整工艺闭环。</p>
+    <div class="proc-grid" id="procGrid"></div>
+    <h3 class="cert-title" data-i18n="pat.certTitle">资质与荣誉</h3>
+    <div class="cert-grid">
+      <div class="cert">
+        <div class="pic"><img src="assets/cert1.jpg" alt="IATF 16949 汽车质量管理体系认证证书"></div>
+        <h3 data-i18n="cert1.h3">IATF 16949 认证</h3>
+        <p data-i18n="cert1.p">汽车质量管理体系认证（NQA 颁发），覆盖座椅冲焊件与机加工件生产，有效期至 2029 年 7 月。</p>
+      </div>
+      <div class="cert">
+        <div class="pic"><img src="assets/cert2.jpg" alt="CADCC 会员单位奖牌"></div>
+        <h3 data-i18n="cert2.h3">CADCC 会员单位</h3>
+        <p data-i18n="cert2.p">中华全国工商业联合会汽车经销商商会汽车定制改装行业会员单位（第八届）。</p>
+      </div>
+      <div class="cert">
+        <div class="pic"><img src="assets/cert3.jpg" alt="爱心企业奖牌"></div>
+        <h3 data-i18n="cert3.h3">爱心企业</h3>
+        <p data-i18n="cert3.p">地方颁发的公益荣誉表彰。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 视图：关于昊源 ===== -->
+<section class="view hidden" id="view-about">
+  <div class="section container">
+    <div class="eyebrow">About Us</div>
+    <h2 class="sec-title" data-i18n="about.title">关于昊源</h2>
+    <div class="about-grid">
+      <div>
+        <p data-i18n-html="about.p1"><strong>常州昊源汽车配件有限公司</strong>成立于 <strong>2011 年</strong>，专注高端 MPV 座椅电动化与座舱改装配件，拥有<strong>滑轨专利</strong>与<strong>零重力专利</strong>，<strong>通过 IATF 16949 车规级质量体系认证</strong>。</p>
+        <p data-i18n="about.p2">产品覆盖前排电动化、中排无轨、旋转、零重力、三排座椅躺平，以及通风、加热、按摩、腿托、记忆等功能件，并配套 CMC-II 阻尼杆，服务高端商务用车场景。</p>
+        <p data-i18n="about.p3">企业坚持专车专用开发逻辑，拒绝通用件粗放适配。核心产品矩阵聚焦 MPV 升级四大方向：</p>
+        <ul class="about-list">
+          <li data-i18n="about.li1">无轨支架采用 2.5mm 冷轧钢板一体冲压成型，原生集成静音电动滑动机构，经过 15 万次耐久测试；</li>
+          <li data-i18n="about.li2">手改电系统将手动座椅升级为电动多向调节，保留原车功能；</li>
+          <li data-i18n="about.li3">CMC-II 阻尼杆搭载液压 + 氮气双核阻尼系统，适配 100 余款热门车型；</li>
+          <li data-i18n="about.li4">日昊座椅集成零重力、通风、加热、按摩、360 度旋转等功能，采用人体工程学设计。</li>
+        </ul>
+        <p data-i18n-html="about.p4">昊源打通"车型数据采集—结构研发—测试验证—渠道落地"完整链条，产品覆盖别克 GL8、丰田赛那、腾势 D9、问界 M9 等主流 MPV 车型。一方面回应车主对高品质座舱空间的需求，另一方面解决改装门店、区域代理商配件适配不稳定、方案碎片化的痛点，<strong>推动 MPV 改装行业从手工定制向标准化、工业化转型</strong>。以源头制造与专车开模，<strong>推动 MPV 升级从"靠老师傅经验"走向"靠标准化能力"</strong>。</p>
+        <p data-i18n-html="about.p5">昊源不愿把自己定位成简单的竞争者，而更愿意做产业生态的共建者——与整车厂、渠道商、门店、内容平台与行业展会一起，推动 MPV 后市场走向更专业、更透明、更尊重结构本身的方向。<strong>升级的终点，不是让一台车面目全非，而是让它在原有结构之上，更好地服务于人的真实生活。</strong></p>
+      </div>
+      <ul class="timeline">
+        <li><div class="yr" data-i18n="about.tl1.yr">2011 年</div><div class="txt" data-i18n="about.tl1.txt">公司成立，切入汽车座椅配件领域。</div></li>
+        <li><div class="yr" data-i18n="about.tl2.yr">滑轨产品</div><div class="txt" data-i18n="about.tl2.txt">形成滑轨系列方案，获得滑轨专利。</div></li>
+        <li><div class="yr" data-i18n="about.tl3.yr">零重力专利</div><div class="txt" data-i18n="about.tl3.txt">拓展零重力与中排无轨方案，取得零重力专利。</div></li>
+        <li><div class="yr" data-i18n="about.tl4.yr">多车型适配</div><div class="txt" data-i18n="about.tl4.txt">覆盖别克 GL8、丰田赛那、腾势 D9、岚图梦想家、问界 M9、理想、魏牌高山、传祺、比亚迪夏、奔驰 V 级等主流高端 MPV，配套前排电动化、中排无轨、旋转、零重力与三排座椅躺平等方案。</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 视图：案例展示 ===== -->
+<section class="view hidden" id="view-cases">
+  <div class="section container">
+    <div class="eyebrow">Cases</div>
+    <h2 class="sec-title" data-i18n="case.title">案例展示</h2>
+    <p class="sec-sub" data-i18n="case.sub">分车型、分系列的装车实拍与改装前后对比，图片统一光影与色调。</p>
+    <div class="case-grid" id="caseGrid"></div>
+  </div>
+</section>
+
+<!-- ===== 视图：联系我们 ===== -->
+<section class="view hidden" id="view-contact">
+  <div class="section container">
+    <div class="eyebrow">Contact</div>
+    <h2 class="sec-title" data-i18n="contact.title">联系我们</h2>
+    <div class="contact-grid">
+      <form class="form" id="contactForm">
+        <label data-i18n="contact.l1">姓名</label>
+        <input type="text" id="fName" data-i18n-ph="contact.ph1" placeholder="您的称呼">
+        <label data-i18n="contact.l2">联系方式</label>
+        <input type="text" id="fPhone" data-i18n-ph="contact.ph2" placeholder="电话或微信">
+        <label data-i18n="contact.l3">车型 / 年款</label>
+        <input type="text" id="fModel" data-i18n-ph="contact.ph3" placeholder="如：腾势D9 2024款">
+        <label data-i18n="contact.l4">改装需求</label>
+        <textarea id="fNeed" data-i18n-ph="contact.ph4" placeholder="如需电动前后、无轨、旋转、零重力、功能件等"></textarea>
+        <div style="margin-top:22px">
+          <button type="submit" class="btn btn-gold" data-i18n="contact.submit">提交咨询</button>
+        </div>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+      <div>
+        <ul class="contact-info">
+          <li><strong data-i18n="contact.c1">公司：</strong><span data-i18n="contact.c1val">常州昊源汽车配件有限公司</span></li>
+          <li><strong data-i18n="contact.c2">业务：</strong><span data-i18n="contact.c2val">高端MPV座椅电动化定制 · 改装配件配套</span></li>
+          <li><strong data-i18n="contact.c3">渠道合作：</strong><span data-i18n="contact.c3val">欢迎商务车改装门店与渠道洽谈合作</span></li>
+          <li><strong data-i18n="contact.c4">电话：</strong>18994779997 / 18052702728</li>
+          <li><strong data-i18n="contact.c5">地址：</strong>江苏常州武进礼嘉王言桥170号</li>
+          <li><strong data-i18n="contact.c6">邮箱：</strong>w00baobao@163.com</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4><img class="foot-mark" src="assets/logo.png" alt="昊源汽配 LOGO">昊源汽配 HAOYUAN</h4>
+        <ul><li data-i18n="foot.about">高端MPV座椅电动化定制，滑轨与零重力专利，专车专用开模，无损改装。</li></ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot.prod">产品系列</h4>
+        <ul>
+          <li><a href="#products" data-view="products" data-i18n="fp.p1">前排手改电套件</a></li>
+          <li><a href="#products" data-view="products" data-i18n="fp.p2">中排无轨改装套件</a></li>
+          <li><a href="#products" data-view="products" data-i18n="fp.p3">三排座椅躺平套件</a></li>
+          <li><a href="#products" data-view="products" data-i18n="fp.p4">座椅功能件</a></li>
+          <li><a href="#products" data-view="products" data-i18n="fp.p5">CMC-II 阻尼杆</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot.nav">导航</h4>
+        <ul>
+          <li><a href="#models" data-view="models" data-i18n="nav.models">车型适配</a></li>
+          <li><a href="#cases" data-view="cases" data-i18n="nav.cases">案例展示</a></li>
+          <li><a href="#about" data-view="about" data-i18n="nav.about">关于昊源</a></li>
+          <li><a href="#contact" data-view="contact" data-i18n="nav.contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span data-i18n="foot.cr1">© 2026 常州昊源汽车配件有限公司 · 昊源，代表一种专业！</span>
+      <span data-i18n="foot.cr2">信息以实际经营为准</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 产品详情弹窗 ===== -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+/* ---------- 语言与静态字典 ---------- */
+var lang='zh';
+var T={
+zh:{
+ nav:{home:'首页',products:'产品系列',models:'车型适配',cases:'案例展示',patents:'专利工艺',about:'关于昊源',contact:'联系我们'},
+ hero:{slogan:'昊源，代表一种专业！',h1a:'以工艺',h1b:'重塑商务座舱',lead:'高端MPV座椅电动化定制 · 滑轨与零重力专利技术',btn1:'了解产品 <span class="arrow">›</span>',btn2:'品牌故事 <span class="arrow">›</span>'},
+ adv:{title:'专业，体现在每一处机构',sub:'从测量、开模到装配与出厂检验，以专利与工艺支撑高端商务座舱升级。'},
+ prod:{title:'五大产品系列',sub:'从前排电动化到三排座椅躺平与阻尼杆，专车专用，按需叠加功能件。点击卡片查看详情。'},
+ model:{title:'车型适配查询',sub:'下列为当前主要覆盖方向，具体年款、版本与动力形式以实车核对为准。',th1:'品牌方向',th2:'代表车型',th3:'可适配套件方向',th4:'适配状态',note:'说明：以上只展示了部分适配车型，下单前可通过邮箱等联系方式提供全部适配车型与年款，确认对应套件与功能件；不同配置（高配/低配、座椅布局）适配存在差异。'},
+ pat:{title:'专利与工艺',sub:'拥有滑轨专利与零重力专利，从研发试制到出厂检验形成完整工艺闭环。',certTitle:'资质与荣誉'},
+ cert1:{h3:'IATF 16949 认证',p:'汽车质量管理体系认证（NQA 颁发），覆盖座椅冲焊件与机加工件生产，有效期至 2029 年 7 月。'},
+ cert2:{h3:'CADCC 会员单位',p:'中华全国工商业联合会汽车经销商商会汽车定制改装行业会员单位（第八届）。'},
+ cert3:{h3:'爱心企业',p:'地方颁发的公益荣誉表彰。'},
+ about:{title:'关于昊源',
+   p1:'<strong>常州昊源汽车配件有限公司</strong>成立于 <strong>2011 年</strong>，专注高端 MPV 座椅电动化与座舱改装配件，拥有<strong>滑轨专利</strong>与<strong>零重力专利</strong>，<strong>通过 IATF 16949 车规级质量体系认证</strong>。',
+   p2:'产品覆盖前排电动化、中排无轨、旋转、零重力、三排座椅躺平，以及通风、加热、按摩、腿托、记忆等功能件，并配套 CMC-II 阻尼杆，服务高端商务用车场景。',
+   p3:'企业坚持专车专用开发逻辑，拒绝通用件粗放适配。核心产品矩阵聚焦 MPV 升级四大方向：',
+   li1:'无轨支架采用 2.5mm 冷轧钢板一体冲压成型，原生集成静音电动滑动机构，经过 15 万次耐久测试；',
+   li2:'手改电系统将手动座椅升级为电动多向调节，保留原车功能；',
+   li3:'CMC-II 阻尼杆搭载液压 + 氮气双核阻尼系统，适配 100 余款热门车型；',
+   li4:'日昊座椅集成零重力、通风、加热、按摩、360 度旋转等功能，采用人体工程学设计。',
+   p4:'昊源打通"车型数据采集—结构研发—测试验证—渠道落地"完整链条，产品覆盖别克 GL8、丰田赛那、腾势 D9、问界 M9 等主流 MPV 车型。一方面回应车主对高品质座舱空间的需求，另一方面解决改装门店、区域代理商配件适配不稳定、方案碎片化的痛点，<strong>推动 MPV 改装行业从手工定制向标准化、工业化转型</strong>。以源头制造与专车开模，<strong>推动 MPV 升级从"靠老师傅经验"走向"靠标准化能力"</strong>。',
+   p5:'昊源不愿把自己定位成简单的竞争者，而更愿意做产业生态的共建者——与整车厂、渠道商、门店、内容平台与行业展会一起，推动 MPV 后市场走向更专业、更透明、更尊重结构本身的方向。<strong>升级的终点，不是让一台车面目全非，而是让它在原有结构之上，更好地服务于人的真实生活。</strong>',
+   tl1:{yr:'2011 年',txt:'公司成立，切入汽车座椅配件领域。'},
+   tl2:{yr:'滑轨产品',txt:'形成滑轨系列方案，获得滑轨专利。'},
+   tl3:{yr:'零重力专利',txt:'拓展零重力与中排无轨方案，取得零重力专利。'},
+   tl4:{yr:'多车型适配',txt:'覆盖别克 GL8、丰田赛那、腾势 D9、岚图梦想家、问界 M9、理想、魏牌高山、传祺、比亚迪夏、奔驰 V 级等主流高端 MPV，配套前排电动化、中排无轨、旋转、零重力与三排座椅躺平等方案。'}},
+ case:{title:'案例展示',sub:'分车型、分系列的装车实拍与改装前后对比，图片统一光影与色调。'},
+ contact:{title:'联系我们',l1:'姓名',ph1:'您的称呼',l2:'联系方式',ph2:'电话或微信',l3:'车型 / 年款',ph3:'如：腾势D9 2024款',l4:'改装需求',ph4:'如需电动前后、无轨、旋转、零重力、功能件等',submit:'提交咨询',c1:'公司：',c1val:'常州昊源汽车配件有限公司',c2:'业务：',c2val:'高端MPV座椅电动化定制 · 改装配件配套',c3:'渠道合作：',c3val:'欢迎商务车改装门店与渠道洽谈合作',c4:'电话：',c5:'地址：',c6:'邮箱：'},
+ foot:{about:'高端MPV座椅电动化定制，滑轨与零重力专利，专车专用开模，无损改装。',prod:'产品系列',nav:'导航',cr1:'© 2026 常州昊源汽车配件有限公司 · 昊源，代表一种专业！',cr2:'信息以实际经营为准'},
+ fp:{p1:'前排手改电套件',p2:'中排无轨改装套件',p3:'三排座椅躺平套件',p4:'座椅功能件',p5:'CMC-II 阻尼杆'},
+ linkMore:'查看详情',modalSell:'核心卖点',modalFit:'适配方向',modalInstall:'安装说明',modalFaq:'常见问题',
+ formErr:'请填写姓名与联系方式，便于我们与您对接。',formOk:'已收到您的咨询，我们将尽快与您联系。',
+ docTitle:'昊源汽配 HAOYUAN｜高端MPV座椅电动化定制 · 黑金殿堂',
+ desc:'常州昊源汽车配件有限公司，2011年成立，滑轨与零重力专利，专车专用开模，无损改装，高端MPV座椅电动化、中排无轨、零重力座椅、CMC-II阻尼杆。'
+},
+en:{
+ nav:{home:'Home',products:'Products',models:'Compatibility',cases:'Cases',patents:'Patents',about:'About',contact:'Contact'},
+ hero:{slogan:'HAOYUAN: Professionalism, Redefined!',h1a:'Craftsmanship',h1b:'Reimagining the Business Cabin',lead:'Premium MPV Seat Electrification · Slide Rail & Zero-G Patented Technology',btn1:'Our Products <span class="arrow">›</span>',btn2:'Our Story <span class="arrow">›</span>'},
+ adv:{title:'Professionalism in Every Mechanism',sub:'From measurement and tooling to assembly and final inspection, patents and craftsmanship back every premium cabin upgrade.'},
+ prod:{title:'Five Product Series',sub:'From front-seat electrification to third-row recline and damping rods: vehicle-specific, with optional comfort functions. Click a card for details.'},
+ model:{title:'Compatibility Check',sub:'Main covered directions below; exact year, trim and powertrain are confirmed against the actual vehicle.',th1:'Brand',th2:'Models',th3:'Compatible Kits',th4:'Status',note:'Note: Only a selection of compatible models is shown. Before ordering, provide the full model and year by email or other contact to confirm the matching kit and functional parts; compatibility differs by trim (high/low) and seat layout.'},
+ pat:{title:'Patents & Craft',sub:'Slide-rail and zero-gravity patents; a full craft loop from R&D and prototyping to final inspection.',certTitle:'Certifications & Honors'},
+ cert1:{h3:'IATF 16949 Certification',p:'Automotive quality management system certification (issued by NQA), covering stamped and machined seat components, valid through July 2029.'},
+ cert2:{h3:'CADCC Member',p:'Member of the CADCC automotive custom-modification industry (8th term).'},
+ cert3:{h3:'Caring Enterprise',p:'Local public-welfare honor.'},
+ about:{title:'About HAOYUAN',
+   p1:'<strong>Changzhou Haoyuan Auto Parts Co., Ltd.</strong> was founded in <strong>2011</strong>, focusing on premium MPV seat electrification and cabin modification accessories. It holds <strong>slide-rail patents</strong> and a <strong>zero-gravity patent</strong>, and <strong>is certified to the IATF 16949 automotive quality system</strong>.',
+   p2:'Products cover front-seat electrification, rail-free second row, rotation, zero-gravity, third-row recline, plus ventilation, heating, massage, leg rest, memory and other functional parts, paired with the CMC-II damping rod for premium business-vehicle scenarios.',
+   p3:'The company follows a vehicle-specific development approach and rejects crude generic-part fitting. The core matrix focuses on four MPV upgrade directions:',
+   li1:'The rail-free bracket is integrally stamped from 2.5mm cold-rolled steel, with a built-in silent electric sliding mechanism and 150,000-cycle durability testing;',
+   li2:'The manual-to-electric system upgrades a manual seat to multi-direction electric adjustment while retaining original functions;',
+   li3:'The CMC-II damping rod uses a hydraulic + nitrogen dual-core damping system, compatible with 100+ popular models;',
+   li4:'Haoyuan seats integrate zero-gravity, ventilation, heating, massage, 360° rotation and more, with ergonomic design.',
+   p4:'Haoyuan runs the full chain of "vehicle data collection — structural R&D — test validation — channel rollout", covering mainstream MPVs such as Buick GL8, Toyota Sienna, Denza D9 and AITO M9. It answers owner demand for a premium cabin, while addressing the pain points of unstable fit and fragmented solutions faced by modification shops and regional distributors. <strong>It pushes the MPV modification industry from hand-made customization toward standardization and industrialization</strong>; through in-house manufacturing and vehicle-specific tooling, <strong>it moves MPV upgrades from "master craftsman experience" to "standardized capability"</strong>.',
+   p5:'Haoyuan does not see itself as a simple competitor, but as a builder of the industry ecosystem — working with OEMs, distributors, shops, content platforms and trade shows to steer the MPV aftermarket toward a more professional, transparent, structure-respecting direction. <strong>The end goal of an upgrade is not to disguise the vehicle, but to make it better serve people’s real life on top of its original structure.</strong>',
+   tl1:{yr:'2011',txt:'Company founded, entering the auto seat parts field.'},
+   tl2:{yr:'Slide Rails',txt:'Slide-rail lineup formed; slide-rail patent obtained.'},
+   tl3:{yr:'Zero-Gravity Patent',txt:'Zero-gravity and rail-free second-row solutions expanded; zero-gravity patent obtained.'},
+   tl4:{yr:'Multi-Model Fit',txt:'Covers premium MPVs such as Buick GL8, Toyota Sienna, Denza D9, VOYAH Dreamer, AITO M9, Li Auto, WEY Gaoshan, Trumpchi, BYD Xia and Mercedes-Benz V-Class, with front electrification, rail-free, rotation, zero-gravity and third-row recline solutions.'}},
+ case:{title:'Cases',sub:'Real installation photos and before/after comparisons by model and series, with consistent lighting and tone.'},
+ contact:{title:'Contact Us',l1:'Name',ph1:'Your name',l2:'Contact',ph2:'Phone or WeChat',l3:'Model / Year',ph3:'e.g. Denza D9 2024',l4:'Requirements',ph4:'e.g. electric fore-aft, rail-free, rotation, zero-gravity, comfort parts',submit:'Submit Inquiry',c1:'Company: ',c1val:'Changzhou Haoyuan Auto Parts Co., Ltd.',c2:'Business: ',c2val:'Premium MPV seat electrification · modification accessories',c3:'Partnership: ',c3val:'Business-vehicle modification shops and channels are welcome to partner.',c4:'Phone: ',c5:'Address: ',c6:'Email: '},
+ foot:{about:'Premium MPV seat electrification, slide-rail and zero-gravity patents, vehicle-specific tooling, non-destructive modification.',prod:'Products',nav:'Navigation',cr1:'© 2026 Changzhou Haoyuan Auto Parts Co., Ltd. · HAOYUAN: Professionalism, Redefined!',cr2:'Details subject to actual operation'},
+ fp:{p1:'Front Manual-to-Electric Kit',p2:'Rail-Free Second-Row Kit',p3:'Third-Row Recline Kit',p4:'Seat Accessories',p5:'CMC-II Damping Rod'},
+ linkMore:'Details',modalSell:'Key Features',modalFit:'Compatibility',modalInstall:'Installation',modalFaq:'FAQ',
+ formErr:'Please fill in name and contact so we can reach you.',formOk:'Inquiry received; we will contact you soon.',
+ docTitle:'HAOYUAN | Premium MPV Seat Electrification',
+ desc:'Changzhou Haoyuan Auto Parts Co., Ltd., founded 2011, slide-rail and zero-gravity patents, vehicle-specific tooling, non-destructive modification; premium MPV seat electrification, rail-free second row, zero-gravity seats, CMC-II damping rod.'
+}
+};
+
+/* ---------- 双语数据 ---------- */
+var DATA = {
+zh:{
+ products:[
+  {id:1,name:'前排手改电套件',icon:'seat',
+   short:'手动座椅升级电动调节，专车专用开模，适配前排主驾与副驾。',
+   points:['电动前后 / 高低 / 靠背调节','专车专用开模，结构贴合原车','可叠加通风、加热、记忆等功能件'],
+   fit:'适用于前排手动座椅升级电动的车型，具体以座椅结构核对为准。',
+   install:'专车专用方案，按原车点位装配；具体安装方式以实车配套说明为准。',
+   faq:['是否影响原车其他功能？方案以适配原车结构为前提，不改动原车线路核心功能。','可以后期再加功能件吗？可在电动化基础上按需叠加通风、加热、记忆等。']},
+  {id:2,name:'中排无轨改装套件',icon:'rail',
+   short:'隐藏原车长滑轨，实现中排无轨道电动前后移动，空间更整洁。',
+   points:['无轨道电动前后移动','可叠加旋转套件','可叠加零重力套件'],
+   fit:'主要面向中排为长滑轨布局的高端 MPV，年款与座椅布局需核对。',
+   install:'隐藏原车长滑轨结构，电动前后由专用骨架驱动；安装以实车适配为准。',
+   faq:['无轨后前后行程是否变短？行程按骨架结构设计，兼顾空间与滑动范围。','旋转和零重力可以一起装吗？可以叠加，按车型与配置组合。']},
+  {id:3,name:'三排座椅躺平套件',icon:'frame',
+   short:'三排无轨电动前后滑动，靠背大角度调节，可 180° 放平。',
+   points:['电动前后滑动','靠背大角度调节','180° 放平休憩'],
+   fit:'面向支持三排布局的 MPV，三排座椅躺平方案需现场核对。',
+   install:'以专用电动骨架替换原车三排结构，放平与靠背角度按套件参数实现。',
+   faq:['放平后是否形成平整空间？套件支持大角度放平，具体平整度以实车为准。','三排电动调节范围是多少？按配套骨架参数，详情可咨询确认。']},
+  {id:4,name:'座椅配套功能件',icon:'massage',
+   short:'在电动化基础上叠加舒适功能，按车型与需求选配。',
+   points:['通风','加热','按摩','腿托','座椅记忆'],
+   fit:'随电动化座椅方案选配，不同车型可用功能件组合存在差异。',
+   install:'功能件嵌入对应座椅结构，线路与控制按车型适配布置。',
+   faq:['功能件可以单独加装吗？通常与电动化座椅方案配套，具体以实车为准。','记忆功能可存几组？按套件控制方案实现，详情咨询确认。']},
+  {id:5,name:'CMC-II 阻尼杆',icon:'rod',
+   short:'液压 / 氮气阻尼杆，提升底盘稳定感，收敛余晃、松散与漂浮感；当前物料以亮蓝色为主，另有黑镍色。',
+   points:['液压 / 氮气可选','底盘稳定辅助','不改动原车悬挂'],
+   fit:'面向注重行驶稳定感的 MPV 车型，安装位与杆体规格按车型匹配。',
+   install:'配套安装位装配，不改动原车悬挂结构；效果表述为辅助稳定，不替代原车悬挂设计。',
+   faq:['能完全消除颠簸吗？阻尼杆用于收敛余晃与松散感，不承诺根治颠簸。','液压和氮气怎么选？按车型与使用场景搭配，可咨询确认。']}
+ ],
+ entries:[
+  {dataId:1,pic:'p1',name:'前排电动化',desc:'舒适调节，从容掌控每一段旅程'},
+  {dataId:2,pic:'p2',name:'中排无轨',desc:'无轨设计，空间更纯粹，出行更尊贵'},
+  {dataId:3,pic:'p3',name:'旋转零重力',desc:'一键旋转，置身于零重力的从容境界'},
+  {dataId:4,pic:'p4',name:'三排座椅躺平',desc:'坚固灵活，满足多样出行需求'},
+  {dataId:5,pic:'p5',name:'CMC-II阻尼杆',desc:'专利技术，平顺舒适，稳定如一'}
+ ],
+ models:[
+  ['奔驰','V260/V300L等','前排电动化 / 中排无轨 / 中排拓宽旋转/功能件','适配'],
+  ['别克','GL8/652/653/陆尊/陆尚','前排电动化 / 中排无轨 / 功能件','适配'],
+  ['腾势','D9（初代及新款）','前排电动化 / 中排无轨 / 旋转零重力 / 阻尼杆','适配'],
+  ['岚图','梦想家（24/25/26 款方向）','中排无轨 / 零重力 / 功能件','适配'],
+  ['问界','M7/M8/M9','中排无轨 / 旋转 / 功能件','适配'],
+  ['小鹏','GX/X9','中排无轨 / 旋转 / 功能件','适配'],
+  ['理想','L8/L7（24/26 款方向）','中排无轨 / 零重力 / 功能件','适配'],
+  ['丰田','塞纳/陆巡/埃尔法/汉兰达/卡罗拉等','中排无轨 / 旋转 / 功能件','适配'],
+  ['五菱','华境S/星光730/星光L','中排无轨 / 旋转 / 功能件','适配'],
+  ['魏牌','高7 / 高8 / 高9 / 智慧版方向','前排电动化 / 中排无轨 / 功能件','适配中']
+ ],
+ procs:[
+  {icon:'patent',title:'专利背书',text:'滑轨专利与零重力专利，结构方案具备自主知识产权，证书编号以实际展示为准。'},
+  {icon:'rnd',title:'研发试制',text:'从需求测量、专车专用开模到样件试制，按车型结构反复核对适配。'},
+  {icon:'material',title:'材料与工艺',text:'钢材选型、滑轨与骨架加工、表面处理、阻尼杆装配，按工艺标准执行。'},
+  {icon:'qc',title:'出厂检验',text:'出厂前进行适配核对与功能检验，确保装配与调节到位后交付。'},
+  {icon:'custom',title:'专车专用开模',text:'围绕原车结构开模，避免通用件带来的贴合度与间隙问题。'},
+  {icon:'无损',title:'无损改装导向',text:'方案以适配原车结构为前提，尽量保留原车可恢复性。'}
+ ],
+ cases:[
+  {model:'别克 GL8',pic:'c1',kit:'中排无轨 + 通风加热',note:'长滑轨隐藏，中排电动前后，座舱更整洁。'},
+  {model:'腾势 D9',pic:'c2',kit:'旋转 + 零重力套件',note:'中排旋转与零重力姿态，商务接待更从容。'},
+  {model:'问界 M9',pic:'c3',kit:'三排座椅躺平 + 腿托',note:'三排电动滑动与大角度靠背，长途乘坐更舒适。'},
+  {model:'丰田塞纳',pic:'c4',kit:'前排手改电 + 记忆',note:'前排手动升级电动调节，含座椅记忆功能。'},
+  {model:'岚图梦想家',pic:'c5',kit:'中排无轨 + 按摩腿托',note:'无轨电动前后，叠加按摩与腿托功能件。'},
+  {model:'魏牌高山',pic:'c6',kit:'CMC-II 阻尼杆',note:'底盘稳定辅助，收敛行驶中的余晃与松散感。'}
+ ],
+ advs:[
+  {num:'2011',title:'多年经验',text:'自 2011 年专注座椅电动化与配件。'},
+  {num:'2 项',title:'专利技术',text:'滑轨专利与零重力专利。'},
+  {num:'5 大',title:'产品系列',text:'前排 / 中排 / 三排 / 功能件 / 阻尼杆。'},
+  {num:'专用',title:'专车开模',text:'按原车结构开模，无损改装导向。'}
+ ]
+},
+en:{
+ products:[
+  {id:1,name:'Front Seat Manual-to-Electric Kit',icon:'seat',
+   short:'Upgrades a manual seat to electric adjustment with vehicle-specific tooling, for the front driver and passenger seats.',
+   points:['Electric fore-aft / height / backrest adjustment','Vehicle-specific tooling matching the original structure','Optional ventilation, heating, memory and other comfort parts'],
+   fit:'For models whose front manual seats are upgraded to electric; confirmed against the actual seat structure.',
+   install:'Vehicle-specific solution fitted at original mounting points; installation follows the actual vehicle fitting instructions.',
+   faq:['Does it affect other original functions? The solution keeps the original structure and does not alter core wiring functions.','Can comfort parts be added later? Ventilation, heating and memory can be added on top of the electric setup as needed.']},
+  {id:2,name:'Rail-Free Second-Row Kit',icon:'rail',
+   short:'Hides the original long slide rails for electric rail-free fore-aft movement of the second row, for a cleaner cabin.',
+   points:['Electric rail-free fore-aft movement','Rotation kit available as an add-on','Zero-gravity kit available as an add-on'],
+   fit:'Mainly for premium MPVs with a second-row long-rail layout; year and seat layout to be confirmed.',
+   install:'Conceals the original long rails; electric fore-aft is driven by a dedicated frame; installation confirmed per vehicle.',
+   faq:['Does the travel become shorter after going rail-free? Travel is designed around the frame, balancing space and sliding range.','Can rotation and zero-gravity be fitted together? They can be combined, matched to model and trim.']},
+  {id:3,name:'Third-Row Recline Kit',icon:'frame',
+   short:'Electric rail-free fore-aft sliding for the third row, wide backrest adjustment, and 180° flat recline.',
+   points:['Electric fore-aft sliding','Wide backrest angle adjustment','180° flat recline for rest'],
+   fit:'For MPVs supporting a third-row layout; the recline solution needs on-site confirmation.',
+   install:'Replaces the original third-row structure with a dedicated electric frame; flat and backrest angles follow the kit parameters.',
+   faq:['Does it form a flat surface after reclining? The kit supports wide-angle recline; actual flatness depends on the vehicle.','What is the third-row electric adjustment range? It follows the matched frame parameters; contact us for details.']},
+  {id:4,name:'Seat Comfort Accessories',icon:'massage',
+   short:'Comfort functions added on top of the electric setup, selected by model and needs.',
+   points:['Ventilation','Heating','Massage','Leg rest','Seat memory'],
+   fit:'Selected together with the electric seat package; available combinations vary by model.',
+   install:'Accessories are integrated into the seat structure; wiring and controls are arranged per vehicle.',
+   faq:['Can accessories be installed separately? They usually pair with the electric seat package; subject to the actual vehicle.','How many memory positions can be stored? It follows the kit control scheme; contact us for details.']},
+  {id:5,name:'CMC-II Damping Rod',icon:'rod',
+   short:'Hydraulic / nitrogen damping rod to enhance chassis stability and reduce residual sway, looseness and float; current materials are mainly bright blue, with black-nickel available.',
+   points:['Hydraulic or nitrogen option','Chassis stability support','Original suspension unchanged'],
+   fit:'For MPV drivers who value ride stability; mounting points and rod specifications are matched to the model.',
+   install:'Fitted at matched mounting points without altering the original suspension; it supports stability rather than replacing the original suspension design.',
+   faq:['Does it fully eliminate bumps? The rod reduces residual sway and looseness and does not promise to eliminate bumps.','Hydraulic or nitrogen? Choose by model and usage scenario; contact us to confirm.']}
+ ],
+ entries:[
+  {dataId:1,pic:'p1',name:'Front Electrification',desc:'Comfortable control for every journey'},
+  {dataId:2,pic:'p2',name:'Rail-Free Second Row',desc:'Rail-free design for a purer, more refined ride'},
+  {dataId:3,pic:'p3',name:'Rotation & Zero-Gravity',desc:'One-tap rotation for a calm zero-gravity retreat'},
+  {dataId:4,pic:'p4',name:'Third-Row Recline',desc:'Sturdy and flexible for varied travel needs'},
+  {dataId:5,pic:'p5',name:'CMC-II Damping Rod',desc:'Patented tech for smooth, steady comfort'}
+ ],
+ models:[
+  ['Mercedes-Benz','V260/V300L etc.','Front electrification / Rail-free second row / Widened rotation / Comfort parts','Compatible'],
+  ['Buick','GL8/652/653/LuZun/LuShang','Front electrification / Rail-free second row / Comfort parts','Compatible'],
+  ['Denza','D9 (original & new)','Front electrification / Rail-free second row / Rotation & zero-gravity / Damping rod','Compatible'],
+  ['VOYAH','Dreamer (24/25/26 direction)','Rail-free second row / Zero-gravity / Comfort parts','Compatible'],
+  ['AITO','M7/M8/M9','Rail-free second row / Rotation / Comfort parts','Compatible'],
+  ['XPeng','GX/X9','Rail-free second row / Rotation / Comfort parts','Compatible'],
+  ['Li Auto','L8/L7 (24/26 direction)','Rail-free second row / Zero-gravity / Comfort parts','Compatible'],
+  ['Toyota','Sienna/Land Cruiser/Alphard/Highlander/Corolla etc.','Rail-free second row / Rotation / Comfort parts','Compatible'],
+  ['Wuling','Huajing S/Xingguang 730/Xingguang L','Rail-free second row / Rotation / Comfort parts','Compatible'],
+  ['WEY','High 7 / High 8 / High 9 / Smart Edition','Front electrification / Rail-free second row / Comfort parts','In development']
+ ],
+ procs:[
+  {icon:'patent',title:'Patents',text:'Slide rail and zero-gravity patents; structural solutions hold independent IP, certificate numbers as displayed.'},
+  {icon:'rnd',title:'R&D & Prototyping',text:'From measurement and vehicle-specific tooling to sample prototyping, compatibility checked repeatedly against the model structure.'},
+  {icon:'material',title:'Materials & Craft',text:'Steel selection, rail and frame machining, surface treatment, rod assembly, all to process standards.'},
+  {icon:'qc',title:'Final Inspection',text:'Compatibility and function checks before delivery, ensuring assembly and adjustment are in place.'},
+  {icon:'custom',title:'Vehicle-Specific Tooling',text:'Tooling built around the original structure to avoid fit and gap issues of generic parts.'},
+  {icon:'无损',title:'Non-Destructive Approach',text:'Based on matching the original structure, preserving reversibility where possible.'}
+ ],
+ cases:[
+  {model:'Buick GL8',pic:'c1',kit:'Rail-free + ventilation & heating',note:'Long rails concealed, second-row electric fore-aft, cleaner cabin.'},
+  {model:'Denza D9',pic:'c2',kit:'Rotation + zero-gravity kit',note:'Second-row rotation and zero-gravity posture for composed business reception.'},
+  {model:'AITO M9',pic:'c3',kit:'Third-row recline + leg rest',note:'Third-row electric slide and wide backrest for longer journeys.'},
+  {model:'Toyota Sienna',pic:'c4',kit:'Manual-to-electric front + memory',note:'Front seats upgraded to electric adjustment with memory.'},
+  {model:'VOYAH Dreamer',pic:'c5',kit:'Rail-free + massage leg rest',note:'Rail-free electric fore-aft with massage and leg rest.'},
+  {model:'WEY Gaoshan',pic:'c6',kit:'CMC-II damping rod',note:'Chassis stability support, reducing sway and looseness on the move.'}
+ ],
+ advs:[
+  {num:'2011',title:'Years of Experience',text:'Focused on seat electrification and accessories since 2011.'},
+  {num:'2',title:'Patents',text:'Slide rail and zero-gravity patents.'},
+  {num:'5',title:'Product Lines',text:'Front / second row / third row / accessories / damping rod.'},
+  {num:'Specific',title:'Custom Tooling',text:'Tooled to the original structure, non-destructive approach.'}
+ ]
+}
+};
+
+/* ---------- 图标 ---------- */
+function icon(name){
+  var s='<svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">';
+  var p={
+    seat:'<path d="M16 8h12v14H16z"/><path d="M16 22h16v10H16z"/><path d="M20 32v6M30 32v6"/><path d="M14 38h20"/>',
+    rail:'<path d="M8 24h32"/><path d="M14 16v16M34 16v16"/><path d="M10 12h28"/>',
+    frame:'<path d="M12 16h24l6 12H6z"/><path d="M16 28v8M32 28v8"/><path d="M12 36h24"/>',
+    massage:'<circle cx="24" cy="18" r="6"/><path d="M14 38c2-8 18-8 20 0"/><path d="M24 24v6"/>',
+    rod:'<path d="M10 24h20"/><path d="M30 24h8"/><circle cx="10" cy="24" r="3"/><circle cx="38" cy="24" r="3"/><path d="M14 20v8M18 20v8M22 20v8M26 20v8"/>',
+    patent:'<path d="M24 6l14 6v10c0 9-6 15-14 18-8-3-14-9-14-18V12z"/><path d="M17 24l5 5 9-10"/>',
+    rnd:'<path d="M8 32l10-10 6 6L34 18"/><path d="M30 18h6v6"/>',
+    material:'<path d="M14 8h20l6 12-16 16L8 20z"/><path d="M8 20h32M24 20v16"/>',
+    qc:'<circle cx="24" cy="24" r="16"/><path d="M16 24l6 6 10-12"/>',
+    custom:'<path d="M10 30l14-14 6 6-14 14z"/><path d="M28 10l6 6"/>',
+    无损:'<path d="M12 12h24v24H12z"/><path d="M18 24h12"/>'
+  };
+  return s+(p[name]||p.seat)+'</svg>';
+}
+
+/* ---------- 渲染 ---------- */
+function renderEntries(){
+  var el=document.getElementById('homeEntries');
+  el.innerHTML=DATA[lang].entries.map(function(d){
+    return '<div class="entry" data-id="'+d.dataId+'"><div class="pic '+d.pic+'"></div><div class="body"><h3>'+d.name+'</h3><p>'+d.desc+'</p></div></div>';
+  }).join('');
+}
+function renderAdv(){
+  var el=document.getElementById('homeAdv');
+  el.innerHTML=DATA[lang].advs.map(function(a){
+    return '<div class="adv"><div class="num">'+a.num+'</div><h4>'+a.title+'</h4><p>'+a.text+'</p></div>';
+  }).join('');
+}
+function renderProd(){
+  var el=document.getElementById('prodGrid');
+  el.innerHTML=DATA[lang].products.map(function(d){
+    return '<div class="prod-card" data-id="'+d.id+'">'+icon(d.icon)+
+      '<h3>'+d.name+'</h3><p>'+d.short+'</p>'+
+      '<div class="tags">'+d.points.slice(0,3).map(function(t){return '<span class="tag">'+t+'</span>';}).join('')+'</div>'+
+      '<span class="link-more">'+T[lang].linkMore+' →</span></div>';
+  }).join('');
+}
+function renderModels(){
+  var el=document.getElementById('modelBody');
+  el.innerHTML=DATA[lang].models.map(function(m){
+    return '<tr><td>'+m[0]+'</td><td>'+m[1]+'</td><td>'+m[2]+'</td><td><span class="status">'+m[3]+'</span></td></tr>';
+  }).join('');
+}
+function renderProc(){
+  var el=document.getElementById('procGrid');
+  el.innerHTML=DATA[lang].procs.map(function(p){
+    return '<div class="proc">'+icon(p.icon)+'<h3>'+p.title+'</h3><p>'+p.text+'</p></div>';
+  }).join('');
+}
+function renderCases(){
+  var el=document.getElementById('caseGrid');
+  el.innerHTML=DATA[lang].cases.map(function(c){
+    return '<div class="case"><div class="ph '+c.pic+'"></div><div class="body"><h3>'+c.model+'</h3><p>'+c.kit+'</p><p style="margin-top:6px">'+c.note+'</p></div></div>';
+  }).join('');
+}
+function renderAll(){
+  renderEntries();renderAdv();renderProd();renderModels();renderProc();renderCases();
+}
+
+/* ---------- 路由 ---------- */
+var VIEWS=['home','products','models','patents','about','cases','contact'];
+function show(view){
+  VIEWS.forEach(function(v){
+    document.getElementById('view-'+v).classList.toggle('hidden',v!==view);
+  });
+  document.querySelectorAll('.nav-links a,.mobile-menu a').forEach(function(a){
+    a.classList.toggle('active',a.dataset.view===view);
+  });
+  window.scrollTo({top:0,behavior:'auto'});
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+function route(){
+  var h=(location.hash||'#home').replace('#','');
+  if(VIEWS.indexOf(h)<0) h='home';
+  show(h);
+}
+window.addEventListener('hashchange',route);
+
+/* ---------- 事件绑定 ---------- */
+document.addEventListener('click',function(e){
+  var link=e.target.closest('[data-view]');
+  if(link){
+    var v=link.dataset.view;
+    if(VIEWS.indexOf(v)>=0){
+      e.preventDefault();
+      location.hash=v;
+      show(v);
+    }
+  }
+});
+document.getElementById('burger').addEventListener('click',function(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+
+/* ---------- 产品详情弹窗 ---------- */
+var mask=document.getElementById('modalMask');
+function openModal(id){
+  var d=DATA[lang].products.filter(function(x){return x.id===id;})[0];
+  if(!d)return;
+  var html='<h3>'+d.name+'</h3><p>'+d.short+'</p>'+
+    '<h4>'+T[lang].modalSell+'</h4><ul>'+d.points.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul>'+
+    '<h4>'+T[lang].modalFit+'</h4><p>'+d.fit+'</p>'+
+    '<h4>'+T[lang].modalInstall+'</h4><p>'+d.install+'</p>'+
+    '<h4>'+T[lang].modalFaq+'</h4><ul>'+d.faq.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul>';
+  document.getElementById('modalBody').innerHTML=html;
+  mask.classList.add('open');
+}
+document.getElementById('prodGrid').addEventListener('click',function(e){
+  var card=e.target.closest('.prod-card');
+  if(card) openModal(Number(card.dataset.id));
+});
+document.getElementById('homeEntries').addEventListener('click',function(e){
+  var card=e.target.closest('.entry');
+  if(card) openModal(Number(card.dataset.id));
+});
+function closeModal(){mask.classList.remove('open');}
+document.getElementById('modalClose').addEventListener('click',closeModal);
+mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+
+/* ---------- 表单 ---------- */
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=document.getElementById('fName').value.trim();
+  var phone=document.getElementById('fPhone').value.trim();
+  var msg=document.getElementById('formMsg');
+  if(!name||!phone){msg.textContent=T[lang].formErr;return;}
+  msg.textContent=T[lang].formOk;
+  this.reset();
+});
+
+/* ---------- 回到顶部 ---------- */
+var toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){
+  toTop.classList.toggle('show',window.scrollY>400);
+});
+toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* ---------- 语言切换 ---------- */
+function getT(key){
+  return key.split('.').reduce(function(o,k){return o?o[k]:undefined;},T[lang]);
+}
+function applyStatic(){
+  document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(function(el){
+    var v=getT(el.dataset.i18n||el.dataset.i18nHtml);
+    if(v!==undefined) el.innerHTML=v;
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+    var v=getT(el.dataset.i18nPh);
+    if(v!==undefined) el.placeholder=v;
+  });
+  document.title=T[lang].docTitle;
+  var md=document.getElementById('metaDesc'); if(md) md.content=T[lang].desc;
+  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
+  document.querySelectorAll('.lang-switch').forEach(function(sw){
+    sw.querySelectorAll('[data-lang]').forEach(function(s){
+      s.classList.toggle('on',s.dataset.lang===lang);
+    });
+  });
+}
+function setLang(l){
+  if(l!=='zh'&&l!=='en') l='zh';
+  lang=l;
+  try{localStorage.setItem('hy_lang',l);}catch(e){}
+  applyStatic();
+  renderAll();
+}
+
+/* ---------- 初始化 ---------- */
+(function(){
+  try{var saved=localStorage.getItem('hy_lang'); if(saved==='en'||saved==='zh') lang=saved;}catch(e){}
+  document.querySelectorAll('.lang-switch').forEach(function(sw){
+    sw.addEventListener('click',function(e){
+      var t=e.target.closest('[data-lang]');
+      if(t) setLang(t.dataset.lang);
+    });
+  });
+  applyStatic();
+  renderAll();
+  route();
+})();
+</script>
+</body>
+</html>
